@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Calculadora de Matrices Cuadradas
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <!-- TITULO -->
+
+        <header>
+
+            <h1>
+                Calculadora de Matrices Cuadradas
+            </h1>
+
+            <p>
+                Solución matematicamente paso a paso para operaciones con matrices cuadradas
+            </p>    
+        </header>
+
+        <!-- MATRICES -->
+
+        <section class="panel-matrices">
+
+            <!-- MATRIZ A -->
+
+            <div class="matriz-panel">
+
+                <h2>
+                    Matriz A
+                </h2>
+
+                <div class="controles">
+
+                    <button onclick="agregarFila('A')">
+                        ➕ Fila
+                    </button>
+
+                    <button onclick="eliminarFila('A')">
+                        ➖ Fila
+                    </button>
+
+                    <button onclick="agregarColumna('A')">
+                        ➕ Columna
+                    </button>
+
+                    <button onclick="eliminarColumna('A')">
+                        ➖ Columna
+                    </button>
+
+                </div>
+
+                <div id="matrizA"></div>
+
+                <!-- OPERACIONES INDIVIDUALES -->
+
+                <div class="operaciones-individuales">
+
+                    <button onclick="determinante('A')">
+                        Determinante
+                    </button>
+
+                    <button onclick="transpuesta('A')">
+                        Transpuesta
+                    </button>
+
+                    <button onclick="inversa('A')">
+                        Inversa
+                    </button>
+
+                    <button onclick="gauss('A')">
+                        Gauss
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- CENTRO -->
+
+            <div class="operaciones-centro">
+
+                <button onclick="sumarMatrices()">
+                    A + B
+                </button>
+
+                <button onclick="restarMatrices()">
+                    A - B
+                </button>
+
+                <button onclick="multiplicarMatrices()">
+                    A × B
+                </button>
+
+            </div>
+
+            <!-- MATRIZ B -->
+
+            <div class="matriz-panel">
+
+                <h2>
+                    Matriz B
+                </h2>
+
+                <div class="controles">
+
+                    <button onclick="agregarFila('B')">
+                        ➕ Fila
+                    </button>
+
+                    <button onclick="eliminarFila('B')">
+                        ➖ Fila
+                    </button>
+
+                    <button onclick="agregarColumna('B')">
+                        ➕ Columna
+                    </button>
+
+                    <button onclick="eliminarColumna('B')">
+                        ➖ Columna
+                    </button>
+
+                </div>
+
+                <div id="matrizB"></div>
+
+                <!-- OPERACIONES INDIVIDUALES -->
+
+                <div class="operaciones-individuales">
+
+                    <button onclick="determinante('B')">
+                        Determinante
+                    </button>
+
+                    <button onclick="transpuesta('B')">
+                        Transpuesta
+                    </button>
+
+                    <button onclick="inversa('B')">
+                        Inversa
+                    </button>
+
+                    <button onclick="gauss('B')">
+                        Gauss
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULA -->
+
+        <section class="formula-box">
+
+            <h2>
+                Fórmula Matemática
+            </h2>
+
+            <div id="formula"></div>
+
+        </section>
+
+        <!-- PROCEDIMIENTO -->
+
+        <section class="procedimiento-box">
+
+            <h2>
+                Procedimiento Paso a Paso
+            </h2>
+
+            <div id="pasos"></div>
+
+        </section>
+
+        <!-- RESULTADO -->
+
+        <section class="resultado-box">
+
+            <h2>
+                Resultado
+            </h2>
+
+            <div id="resultado"></div>
+
+        </section>
+
+    </div>
+
+    <!-- API -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.2/math.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
